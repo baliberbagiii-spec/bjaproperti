@@ -1,4 +1,4 @@
-const API_BASE = 'https://script.google.com/macros/s/AKfycbwcyvH_1uzUB8n03RzHSQ-MOa2O6lomj8ZpVsbe7VYB6m5GiVnuYuSo5EApuSReV1eVrg/exec';
+const API_BASE = 'https://cors-anywhere.herokuapp.com/https://script.google.com/macros/s/AKfycbzSjhJq4JNVhUqFfyyrlRgefr8ac36yDoi_1Agryb2JiPWHaqzvkDpfyCjotHYD9XjC/exec';
 
 function formatRupiah(amount) {
   if (!amount) return 'Harga tidak tersedia';
